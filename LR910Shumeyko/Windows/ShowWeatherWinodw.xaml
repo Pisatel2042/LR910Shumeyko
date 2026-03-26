@@ -1,0 +1,36 @@
+﻿<Window
+    x:Class="LR910Shumeyko.Windows.ShowWeatherWinodw"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:local="clr-namespace:LR910Shumeyko.Windows"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    Title="ShowWeatherWinodw"
+    Width="800"
+    Height="450"
+    mc:Ignorable="d">
+    <Grid>
+        <Label
+            x:Name="labelContent"
+            Margin="0,17,0,0"
+            VerticalAlignment="Top"
+            HorizontalContentAlignment="Center"
+            Content="Просмотр всей погоды"
+            FontSize="20" />
+        <Button
+            x:Name="buttonBack"
+            Width="95"
+            Height="32"
+            Margin="28,14,0,0"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Top"
+            Click="buttonBack_Click"
+            Content="Назад" />
+        <ScrollViewer Margin="0,60,0,0" VerticalScrollBarVisibility="Auto">
+            <WrapPanel
+                x:Name="wrapPanelWeather"
+                Width="Auto"
+                Height="Auto" />
+        </ScrollViewer>
+    </Grid>
+</Window>
